@@ -10,8 +10,10 @@ A responsive interactive Todo Card with editing, status control, overdue handlin
 - Delete confirmation dialog
 - Responsive and accessible
 
+## Files
+index.html
+style.css
+script.js
+
 ## Run locally
-```bash
-git clone https://github.com/NassieComfort/Todo-card-stage1a.git
-cd Todo-card-stage1a
-start index.html
+Open index.html in your browser.
